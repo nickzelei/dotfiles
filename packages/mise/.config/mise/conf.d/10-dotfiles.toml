@@ -13,8 +13,13 @@ hyperfine = "latest"
 lazygit = "latest"
 ripgrep = "latest"
 zoxide = "latest"
+1password = "latest"
 
 # Spelled with the backend because plain `neovim` resolves to a vfox Lua plugin
 # that calls the GitHub API itself — it ignores mise's token and records no URL in
 # mise.lock, so a fresh box resolves it live and 403s on the anonymous 60/hr limit.
 "aqua:neovim/neovim" = "latest"
+# 1Password CLI (`op`). aqua for the same reason as neovim (the registry default
+# is vfox), but pinned: it ships from cache.agilebits.com, not GitHub releases, so
+# aqua can't list versions and `latest` fails to resolve. Bump by hand.
+#"aqua:1password/cli" = "latest"
