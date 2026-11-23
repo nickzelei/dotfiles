@@ -13,8 +13,9 @@
 [commit]
 	gpgsign = true
 
-[url "git@github.com:"]
-	pushInsteadOf = https://github.com/
+# No pushInsteadOf here: it can't be undone from config.local, and some machines push
+# over HTTPS with a scoped token (gh auth setup-git) rather than an account SSH key.
+# Machines that push over SSH set it in config.local.
 
 [init]
 	defaultBranch = main
