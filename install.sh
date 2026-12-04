@@ -178,7 +178,7 @@ if command -v stow >/dev/null 2>&1; then
   done
 
   # --ignore the marker so `packages/<opt>/.optional` is never linked into $HOME.
-  stow --restow --ignore='\.optional' --ignore='^mise\.lock$' \
+  stow --restow --ignore='\.optional' --ignore='mise\.lock' \
     --dir="$PKG_DIR" --target="$HOME" "${names[@]}"
 else
   # No stow (e.g. a minimal container image). We deliberately DON'T try to install it
