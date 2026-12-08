@@ -1,3 +1,8 @@
+[settings]
+# Supply-chain cooldown: only resolve tool versions released at least 7 days ago, so a
+# compromised release has time to be caught and pulled before it lands here.
+minimum_release_age = "7d"
+
 [tools]
 go = "latest"
 herdr = "latest"
